@@ -1,6 +1,6 @@
 # PharmaLink Front-End
 
-> Fork of the team's upstream repo [Omar-Nabil2/PharmaLink-Front-End](https://github.com/Omar-Nabil2/PharmaLink-Front-End). Ziad Hany was the backend lead and the top contributor, with 222 commits on the backend.
+> Fork of the team's upstream repo [Omar-Nabil2/PharmaLink-Front-End](https://github.com/Omar-Nabil2/PharmaLink-Front-End). Ziad Hany led the project across the frontend and the [backend](https://github.com/Shady-Mo/PharmaLink) and was the top contributor on both: 260 commits on this frontend repo and 222 on the backend, 482 in total.
 
 PharmaLink is a healthcare order and fulfillment platform. This repository contains the Angular front-end for the MVP and is designed around the database model below: patients register, save addresses, browse orders, and platform and pharmacist users manage inventory and fulfillment.
 
